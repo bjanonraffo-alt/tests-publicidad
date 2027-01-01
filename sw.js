@@ -1,4 +1,4 @@
-const CACHE = 'tests-ucm-c0d828336c';
+const CACHE = 'tests-ucm-82e9d4cc91';
 const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
